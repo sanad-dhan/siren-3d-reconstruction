@@ -1,0 +1,11 @@
+torch
+torchvision
+torchaudio
+numpy
+open3d
+trimesh
+scikit-image
+tqdm
+matplotlib
+# For CUDA 11.8 users:
+# pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu118
